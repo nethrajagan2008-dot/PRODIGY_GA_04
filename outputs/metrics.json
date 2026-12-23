@@ -1,0 +1,25 @@
+{
+  "config": {
+    "data_dir": "data\\facades",
+    "direction": "BtoA",
+    "image_size": 128,
+    "base_channels": 16,
+    "norm": "batch",
+    "epochs": 20,
+    "batch_size": 4,
+    "lr": 0.0002,
+    "lambda_l1": 100.0,
+    "seed": 42
+  },
+  "metrics": {
+    "initial_val_l1": 0.37331,
+    "initial_val_psnr": 12.868,
+    "final_val_l1": 0.35546,
+    "final_val_psnr": 12.881,
+    "train_samples": 400,
+    "val_samples": 100,
+    "generator_params": 2617507,
+    "discriminator_params": 176081,
+    "total_time_sec": 776.9
+  }
+}
